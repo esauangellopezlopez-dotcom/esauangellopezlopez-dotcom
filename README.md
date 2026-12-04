@@ -52,14 +52,3 @@
 | **Sistema de RH y asistencia** | Expedientes, turnos rotativos, reloj checador biométrico y prenómina automatizada | Laravel · MySQL · Alpine.js · Chart.js |
 | **Tablero de indicadores de calidad** | Semáforo, metas y tendencias de 9 módulos; exportación a Excel, PDF y CSV | Laravel · MySQL · Chart.js |
 | **Servitec** | Plataforma para contratar servicios técnicos a domicilio | Python · SQL · PythonAnywhere |
-
-### 📊 Estadísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=esauangellopezlopez-dotcom&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esauangellopezlopez-dotcom&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=esauangellopezlopez-dotcom&theme=tokyonight&hide_border=true&locale=es" alt="Racha"/>
-</p>
