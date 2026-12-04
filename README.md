@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Angel Esau López López 👋</h1>
+<h1 align="center">Hola, soy Angel Esau López López </h1>
 <h3 align="center">Ingeniero en Sistemas · Desarrollador Full Stack (Laravel · React · PostgreSQL)</h3>
 
 <p align="center">
