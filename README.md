@@ -48,7 +48,8 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| **COORMED** | SaaS multi‑cliente para hospitales: 11 módulos en tiempo real, Row‑Level Security, 2FA y 275 pruebas automatizadas | Laravel 13 · React 19 · TypeScript · PostgreSQL 17 · Reverb |
-| **Sistema de RH y asistencia** | Expedientes, turnos rotativos, reloj checador biométrico y prenómina automatizada | Laravel · MySQL · Alpine.js · Chart.js |
-| **Tablero de indicadores de calidad** | Semáforo, metas y tendencias de 9 módulos; exportación a Excel, PDF y CSV | Laravel · MySQL · Chart.js |
+| **COORMED** · proyecto propio | SaaS multi‑cliente para hospitales: 11 módulos en tiempo real, Row‑Level Security, 2FA y 275 pruebas automatizadas | Laravel 13 · React 19 · TypeScript · PostgreSQL 17 · Reverb |
+| **Sistema de RH y asistencia** · Servicios de Salud Tuxtla, en producción | Expedientes, turnos rotativos, reloj checador biométrico y prenómina automatizada | Laravel · MySQL · Alpine.js · Chart.js |
+| **Tablero de indicadores de calidad** · Servicios de Salud Tuxtla, en producción | Semáforo, metas y tendencias de 9 módulos; exportación a Excel, PDF y CSV | Laravel · MySQL · Chart.js |
+| **Descubre Chiapas** | Plataforma de turismo para Chiapas: fichas de tours, hoteles y restaurantes con contacto directo por WhatsApp, mapa interactivo de los 124 municipios con datos del INEGI, calendario de fiestas, menú digital con QR y panel de reservas | Laravel 12 · MySQL · Tailwind CSS · Alpine.js · Leaflet |
 | **Servitec** | Plataforma para contratar servicios técnicos a domicilio | Python · SQL · PythonAnywhere |
